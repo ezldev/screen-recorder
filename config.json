@@ -1,0 +1,9 @@
+﻿{
+    "audioDevice":  "Stereo Mix (Realtek High Definition Audio)",
+    "format":  "mp4",
+    "width":  1920,
+    "directory":  "C:\\custom\\recordings",
+    "offsetX":  0,
+    "offsetY":  0,
+    "height":  1080
+}
